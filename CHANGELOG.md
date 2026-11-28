@@ -1,5 +1,9 @@
 # 更新日志
 
+## Windows x64 1.0.4 — 2026-11-28
+
+CUDA 扩展下载按实际分片吞吐换线，并从已下载的位置继续。 [更新说明](releases/desktop-v1.0.4/notes.md)
+
 ## Windows x64 1.0.3 — 2026-11-28
 
 按 20 MB 样本和 5 秒时间上限测量 CUDA 下载线路。 [更新说明](releases/desktop-v1.0.3/notes.md)
