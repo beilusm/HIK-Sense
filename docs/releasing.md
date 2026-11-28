@@ -13,7 +13,6 @@ releases/
     latest.json
   desktop/
     latest.json
-    v2/latest.json
   desktop-v<versionName>/
     notes.md
     qt-source.txt
@@ -79,7 +78,7 @@ https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
 6. 发布正式 Release 并显式设为 latest；读取固定 JSON 地址和标准 latest API，核对返回同一版本。
 7. 记录实际发布地址和提交。测试人员在获准的目标设备上验证实际更新入口与升级，并登记版本和结果。产品体验反馈单独记录。
 
-## Windows 桌面正式版
+## 桌面正式版
 
 - 同批批准的桌面目标共用 `desktop-v<versionName>`。标签指向本批的发布元数据提交，
   正文使用版本目录中的 `notes.md`，附对应的 Qt 源码与替换说明链接。
@@ -90,13 +89,12 @@ https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
   安装包未使用 Authenticode 发布者签名，Windows 可能提示「未知发布者」。
 - 在草稿核对安装包的文件名、大小和 SHA-256 与 4117 正式打包回执一致，发布桌面 Release 时关闭 GitHub 的「设为最新版」。
   从公网读回桌面附件，并确认 GitHub latest API 及 Android 固定更新 JSON 继续指向当前 Android 版本。
-- `releases/desktop/latest.json` 保留 schema 1，供旧 Windows 客户端读取。
-  新客户包使用 `releases/desktop/v2/latest.json` 的 schema 2，目标分别为
-  `windows-x64`、`ubuntu-24.04-amd64` 和 `arch-x86_64`。两个索引的
-  `applicationId` 均为 `com.hikvision.hik-sense.desktop`。每个目标最多保留一条已公开发行记录，
+- 三端客户包读取 `releases/desktop/latest.json`。索引格式为 `schemaVersion: 1`，
+  `applicationId` 为 `com.hikvision.hik-sense.desktop`。目标分别为
+  `windows-x64`、`ubuntu-24.04-amd64` 和 `arch-x86_64`。每个目标最多保留一条已公开发行记录，
   包含版本、发布日期、附件字节数、更新说明、发行页和固定下载地址。无已公开桌面版本时保留空 `releases` 列表。
-- 从 `main` 的两个当前索引暂存新条目，保留本批未更新目标。每份获准主包都公开且可读回后，
-  在同一提交更新两个固定索引并匿名核对。桌面草稿与 CUDA 扩展均不进入主包索引。
+- 从 `main` 的当前索引暂存新条目，保留本批未更新目标。每份获准主包都公开且可读回后，
+  更新固定索引并匿名核对。桌面草稿与 CUDA 扩展均不进入主包索引。
 
 ## Windows CUDA 超分扩展
 

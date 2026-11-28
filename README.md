@@ -4,10 +4,6 @@
 
 本仓库用于发布 HIK-Sense Android 和桌面安装包。
 
-## Windows x64 1.0.0
-
-公开安装包已撤下。 [Qt 源码与替换说明](releases/desktop-v1.0.0/qt-source.txt)
-
 ## Android 1.0.36（v52）
 
 发布日期：2026-11-21
@@ -22,7 +18,7 @@
 
 ## 软件检查更新的固定接口
 
-Windows 使用[桌面平台更新索引](releases/desktop/latest.json)。Android 使用下面的固定地址获取更新日志与安装包：
+Windows、Ubuntu 和 Arch 使用[桌面平台更新索引](releases/desktop/latest.json)。Android 使用下面的固定地址获取更新日志与安装包：
 
 ```text
 https://github.com/beilusm/HIK-Sense/releases/latest/download/latest.json
@@ -36,4 +32,4 @@ GitHub 标准最新版 API：
 https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
 ```
 
-Android 使用 `v<versionName>` 标签，Windows 使用 `desktop-v<versionName>` 标签。安装包随对应 Release 发布。
+Android 使用 `v<versionName>` 标签，桌面使用 `desktop-v<versionName>` 标签。安装包随对应 Release 发布。

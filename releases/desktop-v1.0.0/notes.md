@@ -1,4 +1,0 @@
-- 发布 HIK-Sense Windows x64 版，可连接海康 TB-4117 查看热像。
-- 主安装包内置基础超分。兼容的 NVIDIA 显卡可在「更多 → CUDA 超分扩展」下载安装或卸载双档超分。
-- CUDA 扩展提供极高画质（Nomos HAT-S）和极限画质（Real-HAT-GAN）。切换两档时复用已加载的公共运行库。
-- 扩展下载自动选线，支持分段并行下载和断点续传。使用 CUDA 需要兼容的 NVIDIA 显卡驱动，无需另装 CUDA Toolkit。
