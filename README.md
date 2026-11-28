@@ -2,9 +2,15 @@
 海康4117超分软件
 售后QQ群：672819936
 
-本仓库仅用于发布 App 安装包。
+本仓库用于发布 HIK-Sense Android 和桌面安装包。
 
-## 最新版本：1.0.36（v52）
+## Windows x64 1.0.0
+
+发布日期：2026-11-28
+
+[下载安装包](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.0/HIK-Sense-1.0.0-windows-x64.exe) · [发行说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.0)
+
+## Android 1.0.36（v52）
 
 发布日期：2026-11-21
 
@@ -18,7 +24,7 @@
 
 ## 软件检查更新的固定接口
 
-软件始终请求同一个地址，即可取得最新正式版、更新日志与安装包下载地址：
+Windows 使用[桌面平台更新索引](releases/desktop/latest.json)。Android 使用下面的固定地址获取更新日志与安装包：
 
 ```text
 https://github.com/beilusm/HIK-Sense/releases/latest/download/latest.json
@@ -32,4 +38,4 @@ GitHub 标准最新版 API：
 https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
 ```
 
-每个正式版本使用独立标签 `v<versionName>` 和独立 Release；安装包仅作为对应 Release 附件发布。
+Android 使用 `v<versionName>` 标签，Windows 使用 `desktop-v<versionName>` 标签。安装包随对应 Release 发布。
