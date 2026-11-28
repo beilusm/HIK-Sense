@@ -1,5 +1,9 @@
 # 更新日志
 
+## Windows x64 1.0.3 — 2026-11-28
+
+按 20 MB 样本和 5 秒时间上限测量 CUDA 下载线路。 [更新说明](releases/desktop-v1.0.3/notes.md)
+
 ## Windows x64 1.0.2 — 2026-11-28
 
 更新 CUDA 下载线路及 GitHub 直连。 [更新说明](releases/desktop-v1.0.2/notes.md)

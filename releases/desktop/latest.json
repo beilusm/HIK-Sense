@@ -36,15 +36,15 @@
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.2",
+      "versionName": "1.0.3",
       "releaseDate": "2026-11-28",
-      "size": 49232638,
+      "size": 49233277,
       "changelog": [
-        "Windows CUDA 扩展从服务端获取下载线路。切换代理无需重新安装应用。",
-        "GitHub 直连与代理一起参与测速，分片失败后可切换线路继续下载。"
+        "CUDA 扩展对所有可用代理和 GitHub 直连同时测速。每条线路请求 20 MB 样本，统一最多等 5 秒。",
+        "客户端下载时按实际收到的数据量和耗时选路，测速超时的线路也可按已收到的数据参与比较。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.2",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.2/HIK-Sense-1.0.2-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.3",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.3/HIK-Sense-1.0.3-windows-x64.exe"
     }
   ]
 }

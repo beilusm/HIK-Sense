@@ -6,7 +6,7 @@
 
 ## 桌面
 
-- [Windows x64 1.0.2](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.2/HIK-Sense-1.0.2-windows-x64.exe) · [发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.2) · [Qt 源码与替换说明](releases/desktop-v1.0.2/qt-source.txt)
+- [Windows x64 1.0.3](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.3/HIK-Sense-1.0.3-windows-x64.exe) · [发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.3) · [Qt 源码与替换说明](releases/desktop-v1.0.3/qt-source.txt)
 - [Ubuntu 24.04 amd64](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense_1.0.1-1_amd64.deb)
 - [Arch Linux x86_64](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense-1.0.1-1-x86_64.pkg.tar.zst)
 
