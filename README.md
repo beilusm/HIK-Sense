@@ -6,9 +6,7 @@
 
 ## Windows x64 1.0.0
 
-发布日期：2026-11-28
-
-[下载安装包](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.0/HIK-Sense-1.0.0-windows-x64.exe) · [发行说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.0)
+公开安装包已撤下。 [Qt 源码与替换说明](releases/desktop-v1.0.0/qt-source.txt)
 
 ## Android 1.0.36（v52）
 

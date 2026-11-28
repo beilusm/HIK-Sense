@@ -2,7 +2,7 @@
 
 ## Windows x64 1.0.0（2026-11-28）
 
-[Windows 发行说明](releases/desktop-v1.0.0/notes.md)
+公开安装包已撤下。 [Qt 源码与替换说明](releases/desktop-v1.0.0/qt-source.txt)
 
 ## 1.0.36（52）— 2026-11-21
 
