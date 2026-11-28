@@ -1,0 +1,2 @@
+Hikvision-4117 main source revision: d19e394346cc8753e1d92ccc30f4822d27abdc08
+Windows H4D1 build ID: 6c3c833182541e9579ecd58deac65b6c
