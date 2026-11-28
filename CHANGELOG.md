@@ -1,5 +1,9 @@
 # 更新日志
 
+## Windows x64 1.0.2 — 2026-11-28
+
+更新 CUDA 下载线路及 GitHub 直连。 [更新说明](releases/desktop-v1.0.2/notes.md)
+
 ## 桌面 1.0.1 — 2026-11-28
 
 Windows x64、Ubuntu 24.04 amd64 和 Arch x86_64。 [更新说明](releases/desktop-v1.0.1/notes.md)
