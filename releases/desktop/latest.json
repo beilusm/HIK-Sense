@@ -1,5 +1,54 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.hikvision.hik-sense.desktop",
-  "releases": []
+  "releases": [
+    {
+      "target": "ubuntu-24.04-amd64",
+      "versionName": "1.0.1",
+      "releaseDate": "2026-11-28",
+      "size": 58612396,
+      "changelog": [
+        "Windows 安装向导、快捷方式和窗口统一使用 HIK-Sense 名称及图标。首次安装可选目录，覆盖安装沿用登记路径。",
+        "桌面激活窗口默认使用短卡密，离线激活可展开并导入授权文件。",
+        "Windows 可从设置按需安装 CUDA 超分扩展，支持 Nomos HAT-S 和 Real-HAT-GAN 双档，切换时复用已核验的共享运行库。",
+        "新增 Ubuntu 24.04 amd64 DEB 和 Arch Linux x86_64 pacman 客户安装包，桌面更新检查按平台和包型匹配。",
+        "统一「更多」页的信息字号与对齐，长文本随可用宽度换行。",
+        "Windows、Ubuntu 和 Arch 使用同一个桌面更新入口。"
+      ],
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.1",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense_1.0.1-1_amd64.deb"
+    },
+    {
+      "target": "arch-x86_64",
+      "versionName": "1.0.1",
+      "releaseDate": "2026-11-28",
+      "size": 31097331,
+      "changelog": [
+        "Windows 安装向导、快捷方式和窗口统一使用 HIK-Sense 名称及图标。首次安装可选目录，覆盖安装沿用登记路径。",
+        "桌面激活窗口默认使用短卡密，离线激活可展开并导入授权文件。",
+        "Windows 可从设置按需安装 CUDA 超分扩展，支持 Nomos HAT-S 和 Real-HAT-GAN 双档，切换时复用已核验的共享运行库。",
+        "新增 Ubuntu 24.04 amd64 DEB 和 Arch Linux x86_64 pacman 客户安装包，桌面更新检查按平台和包型匹配。",
+        "统一「更多」页的信息字号与对齐，长文本随可用宽度换行。",
+        "Windows、Ubuntu 和 Arch 使用同一个桌面更新入口。"
+      ],
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.1",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense-1.0.1-1-x86_64.pkg.tar.zst"
+    },
+    {
+      "target": "windows-x64",
+      "versionName": "1.0.1",
+      "releaseDate": "2026-11-28",
+      "size": 49232351,
+      "changelog": [
+        "Windows 安装向导、快捷方式和窗口统一使用 HIK-Sense 名称及图标。首次安装可选目录，覆盖安装沿用登记路径。",
+        "桌面激活窗口默认使用短卡密，离线激活可展开并导入授权文件。",
+        "Windows 可从设置按需安装 CUDA 超分扩展，支持 Nomos HAT-S 和 Real-HAT-GAN 双档，切换时复用已核验的共享运行库。",
+        "新增 Ubuntu 24.04 amd64 DEB 和 Arch Linux x86_64 pacman 客户安装包，桌面更新检查按平台和包型匹配。",
+        "统一「更多」页的信息字号与对齐，长文本随可用宽度换行。",
+        "Windows、Ubuntu 和 Arch 使用同一个桌面更新入口。"
+      ],
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.1",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/HIK-Sense-1.0.1-windows-x64.exe"
+    }
+  ]
 }

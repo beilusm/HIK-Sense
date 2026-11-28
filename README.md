@@ -4,6 +4,14 @@
 
 本仓库用于发布 HIK-Sense Android 和桌面安装包。
 
+## 桌面 1.0.1
+
+- [Windows x64](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/HIK-Sense-1.0.1-windows-x64.exe)
+- [Ubuntu 24.04 amd64](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense_1.0.1-1_amd64.deb)
+- [Arch Linux x86_64](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.1/hik-sense-1.0.1-1-x86_64.pkg.tar.zst)
+
+[发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.1) · [Qt 源码与替换说明](releases/desktop-v1.0.1/qt-source.txt)
+
 ## Android 1.0.36（v52）
 
 发布日期：2026-11-21
