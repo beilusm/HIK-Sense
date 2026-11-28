@@ -11,12 +11,16 @@ releases/
   v1.0.32/
     notes.md
     latest.json
+  desktop/latest.json
+  desktop-v<versionName>/
+    notes.md
+    qt-source.txt
 ```
 
-Git 仅保存发布说明、更新元数据和规范。APK 放在 GitHub Release 附件中，不放进 Git。
+Git 仅保存发布说明、更新元数据和规范。安装包和扩展文件作为 GitHub Release 附件分发。
 版本标签标记发布元数据提交，并非应用源码提交；应用源码在独立仓库管理。
 
-## Release 约定
+## Android Release 约定
 
 - 一个正式版本对应一个标签 `v<versionName>`，例如 `v1.0.32`。
 - 标题统一为 `HIK-Sense <versionName>`，正文使用该版本 `notes.md`。
@@ -62,16 +66,43 @@ https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
 其中 `tag_name` 为版本标签，`body` 为 Markdown 更新日志，`assets` 为附件列表。
 自定义 JSON 额外提供 `versionCode`、最低系统版本等 Android 更新需要的明确字段。
 
-## 后续发布顺序
+## Android 发布顺序
 
 1. 取得用户对该批正式发布的明确授权，确认现有 APK 的版本、包名、原证书及静态检查记录。
 2. 新增 `releases/v<versionName>/notes.md` 和 `latest.json`，更新 README 与 CHANGELOG。
    JSON 的更新条目与 Release 正文一致，下载地址使用本次独立版本标签。
-3. 静态核对 JSON、版本/文件名/字节数、文档链接和提交范围；不执行应用功能测试。
+3. 核对 JSON、版本、文件名、字节数、文档链接和提交范围。引用来源仓库中对应 APK 的测试记录和发行批准。
 4. 提交元数据到 `main`，创建对应版本标签，建立草稿 Release。
 5. 上传唯一的该版本 APK 及该版本 `latest.json`，核对附件名称、大小和 uploaded 状态。
 6. 发布正式 Release 并显式设为 latest；读取固定 JSON 地址和标准 latest API，核对返回同一版本。
-7. 记录实际发布地址和提交；所有功能、升级和软件内检查更新的验收由用户执行。
+7. 记录实际发布地址和提交。测试人员在获准的目标设备上验证实际更新入口与升级，并登记版本和结果。产品体验反馈单独记录。
+
+## Windows 桌面正式版
+
+- Windows x64 使用独立标签 `desktop-v<versionName>`。发行附件为
+  `HIK-Sense-<versionName>-windows-x64.exe`，小于 100,000,000 字节。正文使用版本目录中的
+  `notes.md`，附对应的 Qt 源码与替换说明链接。
+- GitHub 分发包使用 H4D1 签名清单验证正式程序组件和可选 CUDA 扩展。发布说明写明
+  安装包未使用 Authenticode 发布者签名，Windows 可能提示「未知发布者」。
+- 在草稿核对安装包的文件名、大小和 SHA-256 与 4117 正式打包回执一致，发布桌面 Release 时关闭 GitHub 的「设为最新版」。
+  从公网读回桌面附件，并确认 GitHub latest API 及 Android 固定更新 JSON 继续指向当前 Android 版本。
+- 桌面安装器可下载后，把对应索引写入 `main` 的 `releases/desktop/latest.json`。
+  索引按平台保留条目，Windows 更新包含版本、日期、大小、日志及该版本的固定下载地址。
+
+## Windows CUDA 超分扩展
+
+使用独立预发布标签 `desktop-cuda-<build_id>`。build ID 来自对应 Windows 主安装包的
+H4D1。扩展 Release 始终保留预发布标记，Android 正式版继续提供 `releases/latest`。
+附件使用 4117 构建导出的固定文件名及内容。扩展的 Release 说明列出对应主包构建、
+系统与显卡要求、依赖许可和需下载的字节数。
+
+1. 取得用户对当前主包和扩展批次的明确发布许可。
+2. 创建草稿并上传扩展导出的文件，核对文件名、字节数和固定 SHA-256。
+3. 发布为预发布并公开读回附件。通过拟配置的代理逐项验证文件，再核对 Android
+   固定更新地址和标准 latest API 仍指向当前 Android 正式 Release。
+4. 在 HIK-Server 启用对应 build ID，读回公网目录。设置页按该 ID 查询下载地址。
+   如实记录对应 Windows 构建的下载、安装、CUDA 预览和卸载验证状态。
+5. 下架时先从 HIK-Server 移除 ID。新构建使用新标签和对应附件。
 
 官方地址规则：[固定最新版及附件链接](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases)、
 [最新版 API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release)。

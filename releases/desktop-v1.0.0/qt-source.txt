@@ -1,0 +1,25 @@
+HIK-Sense graphical interface uses the Qt 6.12.0 shared libraries.
+The LGPLv3, GPLv3 and applicable Qt exception texts accompany the installation
+in the licenses directory. Qt may be modified and used with HIK-Sense under
+the LGPLv3, including reverse engineering to debug library modifications.
+
+Complete Qt 6.12.0 sources for the Windows deployment are available without
+charge at the following locations:
+
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtshadertools-everywhere-src-6.12.0.tar.xz
+
+Use the MSVC 2022 x64 architecture and Release toolchain when building
+compatible replacement DLLs. Qt's Windows build instructions are at
+https://doc.qt.io/qt-6/windows-building.html
+
+Close HIK-Sense before replacing files. Back up the original Qt DLLs and
+plug-ins. Replace the compatible Qt DLLs in the installation's bin directory
+and matching plug-ins in their existing subdirectories; changing files under
+Program Files requires a Windows administrator. Launch HIK-Sense normally.
+To revert, close HIK-Sense and restore the backed-up Qt files.
+
+The application does not include native application executables, activation
+files, the camera SDK, or CUDA dependencies within the replaceable Qt set.
