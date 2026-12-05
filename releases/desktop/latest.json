@@ -4,45 +4,45 @@
   "releases": [
     {
       "target": "ubuntu-24.04-amd64",
-      "versionName": "1.0.6",
-      "releaseDate": "2026-11-29",
-      "size": 58908486,
+      "versionName": "1.0.7",
+      "releaseDate": "2026-12-05",
+      "size": 58979904,
       "changelog": [
-        "拍照和录像可同步保存温度 CSV。拍照支持巡检汇总和单张独立记录，录像支持按所选通道与间隔记录温度。",
-        "新增离线温度曲线查看器，可打开历史记录或外部 CSV，查看曲线、测温点位和明细，并编辑备注。",
-        "工具栏新增图片和视频文件夹入口，Linux 支持在当前工作区打开系统文件管理器。",
-        "新增两组独立测温标记样式，稳定实时预览及增删标记时的显示。"
+        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
+        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
+        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
+        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.6",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.6/hik-sense_1.0.6-1_amd64.deb"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/hik-sense_1.0.7-1_amd64.deb"
     },
     {
       "target": "arch-x86_64",
-      "versionName": "1.0.6",
-      "releaseDate": "2026-11-29",
-      "size": 31348317,
+      "versionName": "1.0.7",
+      "releaseDate": "2026-12-05",
+      "size": 31435018,
       "changelog": [
-        "拍照和录像可同步保存温度 CSV。拍照支持巡检汇总和单张独立记录，录像支持按所选通道与间隔记录温度。",
-        "新增离线温度曲线查看器，可打开历史记录或外部 CSV，查看曲线、测温点位和明细，并编辑备注。",
-        "工具栏新增图片和视频文件夹入口，Linux 支持在当前工作区打开系统文件管理器。",
-        "新增两组独立测温标记样式，稳定实时预览及增删标记时的显示。"
+        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
+        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
+        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
+        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.6",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.6/hik-sense-1.0.6-1-x86_64.pkg.tar.zst"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/hik-sense-1.0.7-1-x86_64.pkg.tar.zst"
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.6",
-      "releaseDate": "2026-11-29",
-      "size": 49483794,
+      "versionName": "1.0.7",
+      "releaseDate": "2026-12-05",
+      "size": 49533878,
       "changelog": [
-        "拍照和录像可同步保存温度 CSV。拍照支持巡检汇总和单张独立记录，录像支持按所选通道与间隔记录温度。",
-        "新增离线温度曲线查看器，可打开历史记录或外部 CSV，查看曲线、测温点位和明细，并编辑备注。",
-        "工具栏新增图片和视频文件夹入口，Linux 支持在当前工作区打开系统文件管理器。",
-        "新增两组独立测温标记样式，稳定实时预览及增删标记时的显示。"
+        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
+        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
+        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
+        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.6",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.6/HIK-Sense-1.0.6-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/HIK-Sense-1.0.7-windows-x64.exe"
     }
   ]
 }
