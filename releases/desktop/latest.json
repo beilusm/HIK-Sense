@@ -4,45 +4,45 @@
   "releases": [
     {
       "target": "ubuntu-24.04-amd64",
-      "versionName": "1.0.7",
-      "releaseDate": "2026-12-05",
-      "size": 58979904,
+      "versionName": "1.0.8",
+      "releaseDate": "2026-12-06",
+      "size": 59026426,
       "changelog": [
-        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
-        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
-        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
-        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
+        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
+        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
+        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
+        "修复 Windows 任务栏和快捷方式的应用图标。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/hik-sense_1.0.7-1_amd64.deb"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense_1.0.8-1_amd64.deb"
     },
     {
       "target": "arch-x86_64",
-      "versionName": "1.0.7",
-      "releaseDate": "2026-12-05",
-      "size": 31435018,
+      "versionName": "1.0.8",
+      "releaseDate": "2026-12-06",
+      "size": 31484497,
       "changelog": [
-        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
-        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
-        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
-        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
+        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
+        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
+        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
+        "修复 Windows 任务栏和快捷方式的应用图标。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/hik-sense-1.0.7-1-x86_64.pkg.tar.zst"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense-1.0.8-1-x86_64.pkg.tar.zst"
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.7",
-      "releaseDate": "2026-12-05",
-      "size": 49533878,
+      "versionName": "1.0.8",
+      "releaseDate": "2026-12-06",
+      "size": 49563779,
       "changelog": [
-        "修复组件校验失败时设备设置读取打断基础预览的问题，完善测温、设备控制、AI 和媒体导出的授权检查。",
-        "温度数据查看器改为整窗显示，支持折叠历史列表、快捷切换记录、重命名和悬停查看各通道读数。",
-        "新版引导从激活开始，逐步带你在真实界面操作相机、测温、拍照、录像与超分。",
-        "修复 Linux Wayland 下部分输入法无法输入中文的问题。"
+        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
+        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
+        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
+        "修复 Windows 任务栏和快捷方式的应用图标。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.7",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.7/HIK-Sense-1.0.7-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/HIK-Sense-1.0.8-windows-x64.exe"
     }
   ]
 }
