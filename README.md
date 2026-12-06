@@ -6,11 +6,11 @@
 
 ## 桌面
 
-- [Windows x64 1.0.8](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/HIK-Sense-1.0.8-windows-x64.exe)
-- [Ubuntu 24.04 amd64 1.0.8](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense_1.0.8-1_amd64.deb)
-- [Arch Linux x86_64 1.0.8](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense-1.0.8-1-x86_64.pkg.tar.zst)
+- [Windows x64 1.0.9](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/HIK-Sense-1.0.9-windows-x64.exe)
+- [Ubuntu 24.04 amd64 1.0.9](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/hik-sense_1.0.9-1_amd64.deb)
+- [Arch Linux x86_64 1.0.9](https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/hik-sense-1.0.9-1-x86_64.pkg.tar.zst)
 
-[桌面 1.0.8 发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8) · [Qt 源码与替换说明](releases/desktop-v1.0.8/qt-source.txt)
+[桌面 1.0.9 发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.9) · [Qt 源码与替换说明](releases/desktop-v1.0.9/qt-source.txt)
 
 ## Android 1.0.36（v52）
 

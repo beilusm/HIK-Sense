@@ -4,45 +4,39 @@
   "releases": [
     {
       "target": "ubuntu-24.04-amd64",
-      "versionName": "1.0.8",
+      "versionName": "1.0.9",
       "releaseDate": "2026-12-06",
-      "size": 59026426,
+      "size": 59038602,
       "changelog": [
-        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
-        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
-        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
-        "修复 Windows 任务栏和快捷方式的应用图标。"
+        "录像改由后台线程直接合成热像和测温标注，减少录制期间的 GPU 开销和界面等待。",
+        "开启 AI 超分时，减少录像对预览帧率的影响。录像继续支持最小化和全屏，成片保留热像四角，并按设置的百分比绘制 OSD。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense_1.0.8-1_amd64.deb"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.9",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/hik-sense_1.0.9-1_amd64.deb"
     },
     {
       "target": "arch-x86_64",
-      "versionName": "1.0.8",
+      "versionName": "1.0.9",
       "releaseDate": "2026-12-06",
-      "size": 31484497,
+      "size": 31500892,
       "changelog": [
-        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
-        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
-        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
-        "修复 Windows 任务栏和快捷方式的应用图标。"
+        "录像改由后台线程直接合成热像和测温标注，减少录制期间的 GPU 开销和界面等待。",
+        "开启 AI 超分时，减少录像对预览帧率的影响。录像继续支持最小化和全屏，成片保留热像四角，并按设置的百分比绘制 OSD。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/hik-sense-1.0.8-1-x86_64.pkg.tar.zst"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.9",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/hik-sense-1.0.9-1-x86_64.pkg.tar.zst"
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.8",
+      "versionName": "1.0.9",
       "releaseDate": "2026-12-06",
-      "size": 49563779,
+      "size": 49573980,
       "changelog": [
-        "录像改用离屏合成。切到后台、最小化或全屏时继续录制热像和测温标注，成片只包含热像和测温标注。",
-        "录像保留热像四角，提升成片分辨率与测温文字清晰度。可在「显示 → OSD 标注」设置 50%–150% 的标注大小，应用于预览、截图与录像。",
-        "激活成功后自动打开新手引导。已激活用户升级后，首次启动会自动显示引导。",
-        "修复 Windows 任务栏和快捷方式的应用图标。"
+        "录像改由后台线程直接合成热像和测温标注，减少录制期间的 GPU 开销和界面等待。",
+        "开启 AI 超分时，减少录像对预览帧率的影响。录像继续支持最小化和全屏，成片保留热像四角，并按设置的百分比绘制 OSD。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.8",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.8/HIK-Sense-1.0.8-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.9",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.9/HIK-Sense-1.0.9-windows-x64.exe"
     }
   ]
 }
