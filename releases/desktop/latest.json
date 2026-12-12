@@ -32,17 +32,17 @@
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.12",
+      "versionName": "1.0.13",
       "releaseDate": "2026-12-12",
-      "size": 50060085,
+      "size": 50064633,
       "changelog": [
-        "改进 Windows CUDA 扩展下载。安装时自动检测可用线路，找到合适的线路就开始下载，无需手动选择。",
-        "大文件改为连续下载，连接中断时自动尝试续传。下载过程中显示速度和预计剩余时间，持续低速时会比较其他线路。",
-        "CUDA 下载、检查更新和在线激活支持 Windows 系统代理。代理连接失败时会给出提示。",
-        "自动测速会向公开镜像请求测试文件，并产生额外流量。建议在不限流量的网络上安装扩展。"
+        "修复 Windows 开启 CUDA 超分后无法完成「本机实测」的问题。Nomos HAT-S 和 Real-HAT-GAN 两档画质均可使用「一键测试」。",
+        "测试时保留当前 CUDA 模型和显卡，比较可用的解码和录像编码方案，减少反复加载模型的等待时间。",
+        "模型加载期间也可以点击测试。软件会等增强画面出现后自动开始，等待期间可以取消。",
+        "修复手动指定 NVIDIA 显卡时可能启动失败的问题。不同 CUDA 模型和显卡设置分别保存实测推荐。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.12",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.12/HIK-Sense-1.0.12-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.13",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.13/HIK-Sense-1.0.13-windows-x64.exe"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # 更新日志
 
+## 桌面 1.0.13（2026-12-12）
+
+修复 Windows 开启 CUDA 超分后无法完成「本机实测」的问题。Nomos HAT-S 和 Real-HAT-GAN 两档画质均可使用「一键测试」。 [更新说明](releases/desktop-v1.0.13/notes.md)
+
 ## 桌面 1.0.12（2026-12-12）
 
 改进 Windows CUDA 扩展下载。安装时自动检测可用线路，找到合适的线路就开始下载，无需手动选择。 [更新说明](releases/desktop-v1.0.12/notes.md)
