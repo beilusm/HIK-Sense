@@ -98,18 +98,18 @@ https://api.github.com/repos/beilusm/HIK-Sense/releases/latest
 
 ## Windows CUDA 超分扩展
 
-使用独立预发布标签 `desktop-cuda-<build_id>`。build ID 来自对应 Windows 主安装包的
-H4D1。扩展 Release 始终保留预发布标记，Android 正式版继续提供 `releases/latest`。
+使用独立预发布标签 `desktop-cuda-<build_id>`。首次上架时采用当批 Windows H4D1 构建 ID。
+`releases/desktop/cuda-assets.json` 以文件名为键、含 `size` 和 `sha256` 的对象为值组成附件清单，按键递归排序、紧凑 ASCII JSON 编码后计算 SHA-256，以此摘要映射到既有标签。相同集合复核全部附件后复用。每个主包独立签名并登记到格式 3 目录。扩展 Release 始终保留预发布标记，Android 正式版继续提供 `releases/latest`。
 附件使用 4117 构建导出的固定文件名及内容。扩展的 Release 说明列出对应主包构建、
 系统与显卡要求、依赖许可和需下载的字节数。
 
 1. 取得用户对当前主包和扩展批次的明确发布许可。
-2. 创建草稿并上传扩展导出的文件，核对文件名、字节数和固定 SHA-256。
-3. 发布为预发布并公开读回附件。通过拟配置的代理逐项验证文件，再核对 Android
+2. 新集合创建草稿并上传扩展导出的文件。对所有集合核对文件名、字节数和固定 SHA-256。
+3. 新集合发布为预发布，所有集合均公开读回附件。通过拟配置的代理逐项验证文件，再核对 Android
    固定更新地址和标准 latest API 仍指向当前 Android 正式 Release。
 4. 在 HIK-Server 启用对应 build ID，读回公网目录。设置页按该 ID 查询下载地址。
    如实记录对应 Windows 构建的下载、安装、CUDA 预览和卸载验证状态。
-5. 下架时先从 HIK-Server 移除 ID。新构建使用新标签和对应附件。
+5. 下架时移除对应的主包 ID 映射，保留供其他构建使用的附件。
 
 官方地址规则：[固定最新版及附件链接](https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases)、
 [最新版 API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release)。
