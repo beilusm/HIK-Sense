@@ -32,17 +32,17 @@
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.11",
+      "versionName": "1.0.12",
       "releaseDate": "2026-12-12",
-      "size": 50048706,
+      "size": 50060085,
       "changelog": [
-        "新手引导新增「开始自动优化」。连接相机后，软件会先开启 AI 超分，等增强画面出现再实测并保存适合这台电脑的设置。",
-        "改善相机首次连接时偶尔只有画面、没有温度的问题。启用测温后，如果迟迟收不到温度数据，软件会自动尝试恢复。",
-        "优化 AI 超分预览和录像的流畅度。可在「系统 → 性能与硬件」中分别设置超分、解码、界面渲染和录像编码所用的硬件。",
-        "测温参数支持按材质选择发射率。亮度和对比度改用百分比显示，新增五种主题色。"
+        "改进 Windows CUDA 扩展下载。安装时自动检测可用线路，找到合适的线路就开始下载，无需手动选择。",
+        "大文件改为连续下载，连接中断时自动尝试续传。下载过程中显示速度和预计剩余时间，持续低速时会比较其他线路。",
+        "CUDA 下载、检查更新和在线激活支持 Windows 系统代理。代理连接失败时会给出提示。",
+        "自动测速会向公开镜像请求测试文件，并产生额外流量。建议在不限流量的网络上安装扩展。"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.11",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.11/HIK-Sense-1.0.11-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.12",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.12/HIK-Sense-1.0.12-windows-x64.exe"
     }
   ]
 }
