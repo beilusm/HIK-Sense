@@ -12,17 +12,14 @@
 
 [桌面 1.0.13 发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.13) · [Qt 源码与替换说明](releases/desktop-v1.0.13/qt-source.txt)
 
-## Android 1.0.36（v52）
+## Android 1.0.37（v53）
 
-发布日期：2026-11-21
+发布日期：2026-12-19
 
-[下载最新安装包](https://github.com/beilusm/HIK-Sense/releases/download/v1.0.36/HIK-Sense-1.0.36-v52-release.apk) · [最新发布](https://github.com/beilusm/HIK-Sense/releases/latest) · [历史版本](https://github.com/beilusm/HIK-Sense/releases) · [更新日志](CHANGELOG.md)
+[下载最新安装包](https://github.com/beilusm/HIK-Sense/releases/download/v1.0.37/HIK-Sense-1.0.37-v53-release.apk) · [最新发布](https://github.com/beilusm/HIK-Sense/releases/latest) · [历史版本](https://github.com/beilusm/HIK-Sense/releases) · [更新日志](CHANGELOG.md)
 
-更新日志：
-
-- 热像预览与拍照录像支持双指缩放。
-- 优化横竖屏的取景与测温布局
-- 修复已知问题
+- 新增常用材质发射率预设，滑动调节时更稳定。
+- 记住上次的全屏预览模式，优化横竖屏切换、工具栏自动隐藏和录制画面方向。
 
 ## 软件检查更新的固定接口
 
