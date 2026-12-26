@@ -12,14 +12,15 @@
 
 [桌面 1.0.13 发布说明](https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.13) · [Qt 源码与替换说明](releases/desktop-v1.0.13/qt-source.txt)
 
-## Android 1.0.37（v53）
+## Android 1.0.38（v54）
 
-发布日期：2026-12-19
+发布日期：2026-12-27
 
-[下载最新安装包](https://github.com/beilusm/HIK-Sense/releases/download/v1.0.37/HIK-Sense-1.0.37-v53-release.apk) · [最新发布](https://github.com/beilusm/HIK-Sense/releases/latest) · [历史版本](https://github.com/beilusm/HIK-Sense/releases) · [更新日志](CHANGELOG.md)
+[下载最新安装包](https://github.com/beilusm/HIK-Sense/releases/download/v1.0.38/HIK-Sense-1.0.38-v54-release.apk) · [最新发布](https://github.com/beilusm/HIK-Sense/releases/latest) · [历史版本](https://github.com/beilusm/HIK-Sense/releases) · [更新日志](CHANGELOG.md)
 
-- 新增常用材质发射率预设，滑动调节时更稳定。
-- 记住上次的全屏预览模式，优化横竖屏切换、工具栏自动隐藏和录制画面方向。
+- 新增新设备免费试用软件
+- 调色板新增 15 种渐变色彩预览，选色更加直观
+- 进一步优化性能
 
 ## 软件检查更新的固定接口
 
