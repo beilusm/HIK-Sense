@@ -1,0 +1,49 @@
+HIK-Sense graphical interface uses the Qt 6.12.0 shared libraries.
+The LGPLv3, GPLv3 and applicable Qt exception texts accompany the installation
+in the licenses directory. Qt may be modified and used with HIK-Sense under
+the LGPLv3, including reverse engineering to debug library modifications.
+
+Complete Qt 6.12.0 sources for the Windows deployment are available without
+charge at the following locations:
+
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtshadertools-everywhere-src-6.12.0.tar.xz
+
+Use the MSVC 2022 x64 architecture and Release toolchain when building
+compatible replacement DLLs. Qt's Windows build instructions are at
+https://doc.qt.io/qt-6/windows-building.html
+
+Close HIK-Sense before replacing files. Back up the original Qt DLLs and
+plug-ins. Replace the compatible Qt DLLs in the installation's bin directory
+and matching plug-ins in their existing subdirectories; changing files under
+Program Files requires a Windows administrator. Launch HIK-Sense normally.
+To revert, close HIK-Sense and restore the backed-up Qt files.
+
+The application does not include native application executables, activation
+files, the camera SDK, or CUDA dependencies within the replaceable Qt set.
+
+HIK-Sense Ubuntu 24.04 amd64
+
+The UI dynamically links Qt 6.12.0. Qt libraries and plugins are replaceable
+in /usr/lib/hik-sense/qt. Their LGPL-3.0/GPL-3.0 notices and Qt exceptions
+accompany the package. Matching Qt sources are available at
+https://download.qt.io/archive/qt/6.12/6.12.0/submodules/ (base, declarative,
+shader tools, SVG and Wayland). Linux plugin RUNPATHs were made relative for
+the application layout. The Qt build options and dependency notices are in
+source/qt. The ICU 73.2 license is included when the official Qt kit supplies
+ICU. Matching ICU source is available at
+https://github.com/unicode-org/icu/releases/tag/release-73-2.
+
+The corresponding FFmpeg 8.0.1 source archive and build configuration
+accompany the package. The private LGPL shared build uses the Ubuntu system
+OpenH264 dependency.
+
+HIK-Sense Arch Linux x86_64
+
+The package dynamically links the Arch system Qt 6.12.x packages.
+Arch provides the corresponding package sources and build configurations at
+https://gitlab.archlinux.org/archlinux/packaging/packages/qt6-base and
+https://gitlab.archlinux.org/archlinux/packaging/packages/qt6-declarative.
+Use compatible system Qt packages when replacing those libraries.
