@@ -4,45 +4,57 @@
   "releases": [
     {
       "target": "arch-x86_64",
-      "versionName": "1.0.11",
-      "releaseDate": "2026-12-12",
-      "size": 32403791,
+      "versionName": "1.1.0",
+      "releaseDate": "2026-12-27",
+      "size": 93632866,
       "changelog": [
-        "新手引导新增「开始自动优化」。连接相机后，软件会先开启 AI 超分，等增强画面出现再实测并保存适合这台电脑的设置。",
-        "改善相机首次连接时偶尔只有画面、没有温度的问题。启用测温后，如果迟迟收不到温度数据，软件会自动尝试恢复。",
-        "优化 AI 超分预览和录像的流畅度。可在「系统 → 性能与硬件」中分别设置超分、解码、界面渲染和录像编码所用的硬件。",
-        "测温参数支持按材质选择发射率。亮度和对比度改用百分比显示，新增五种主题色。"
+        "连接海康 4117，在电脑上实时查看热成像画面",
+        "用 AI 放大画面，看清更多细节",
+        "切换配色，调节亮度和对比度",
+        "自动标出最高温、最低温和中心温度",
+        "点击测温，或拖框查看区域温度",
+        "拍照、录像时同步记录温度",
+        "回看温度曲线，导出数据",
+        "每台设备可联网免费试用 5 分钟"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.11",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.11/hik-sense-1.0.11-1-x86_64.pkg.tar.zst"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.1.0",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.1.0/hik-sense-1.1.0-1-x86_64.pkg.tar.zst"
     },
     {
       "target": "ubuntu-24.04-amd64",
-      "versionName": "1.0.11",
-      "releaseDate": "2026-12-12",
-      "size": 59802090,
+      "versionName": "1.1.0",
+      "releaseDate": "2026-12-27",
+      "size": 120078476,
       "changelog": [
-        "新手引导新增「开始自动优化」。连接相机后，软件会先开启 AI 超分，等增强画面出现再实测并保存适合这台电脑的设置。",
-        "改善相机首次连接时偶尔只有画面、没有温度的问题。启用测温后，如果迟迟收不到温度数据，软件会自动尝试恢复。",
-        "优化 AI 超分预览和录像的流畅度。可在「系统 → 性能与硬件」中分别设置超分、解码、界面渲染和录像编码所用的硬件。",
-        "测温参数支持按材质选择发射率。亮度和对比度改用百分比显示，新增五种主题色。"
+        "连接海康 4117，在电脑上实时查看热成像画面",
+        "用 AI 放大画面，看清更多细节",
+        "切换配色，调节亮度和对比度",
+        "自动标出最高温、最低温和中心温度",
+        "点击测温，或拖框查看区域温度",
+        "拍照、录像时同步记录温度",
+        "回看温度曲线，导出数据",
+        "每台设备可联网免费试用 5 分钟"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.11",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.11/hik-sense_1.0.11-1_amd64.deb"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.1.0",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.1.0/hik-sense_1.1.0-1_amd64.deb"
     },
     {
       "target": "windows-x64",
-      "versionName": "1.0.13",
-      "releaseDate": "2026-12-12",
-      "size": 50064633,
+      "versionName": "1.1.0",
+      "releaseDate": "2026-12-27",
+      "size": 112985294,
       "changelog": [
-        "修复 Windows 开启 CUDA 超分后无法完成「本机实测」的问题。Nomos HAT-S 和 Real-HAT-GAN 两档画质均可使用「一键测试」。",
-        "测试时保留当前 CUDA 模型和显卡，比较可用的解码和录像编码方案，减少反复加载模型的等待时间。",
-        "模型加载期间也可以点击测试。软件会等增强画面出现后自动开始，等待期间可以取消。",
-        "修复手动指定 NVIDIA 显卡时可能启动失败的问题。不同 CUDA 模型和显卡设置分别保存实测推荐。"
+        "连接海康 4117，在电脑上实时查看热成像画面",
+        "用 AI 放大画面，看清更多细节",
+        "切换配色，调节亮度和对比度",
+        "自动标出最高温、最低温和中心温度",
+        "点击测温，或拖框查看区域温度",
+        "拍照、录像时同步记录温度",
+        "回看温度曲线，导出数据",
+        "每台设备可联网免费试用 5 分钟"
       ],
-      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.0.13",
-      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.0.13/HIK-Sense-1.0.13-windows-x64.exe"
+      "releaseUrl": "https://github.com/beilusm/HIK-Sense/releases/tag/desktop-v1.1.0",
+      "downloadUrl": "https://github.com/beilusm/HIK-Sense/releases/download/desktop-v1.1.0/HIK-Sense-1.1.0-windows-x64.exe"
     }
   ]
 }
